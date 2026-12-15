@@ -1,5 +1,9 @@
 # Tembok Ratapan Solo - SSF 2026 Water-Level Forecasting
 
+<p align="center">
+  <img src="assets/pipeline-overview.gif" alt="SSF 2026 Water-Level Forecasting Pipeline Overview" width="100%">
+</p>
+
 ## Achievement
 
 ![SSF 2026 first-place certificate](assets/ssf_2026_first_place_certificate.jpeg)
